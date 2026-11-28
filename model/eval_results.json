@@ -1,0 +1,56 @@
+{
+  "Baseline": {
+    "English": {
+      "wer": 0.0,
+      "cer": 0.0
+    },
+    "Hindi": {
+      "wer": 0.431,
+      "cer": 0.151
+    },
+    "Kannada": {
+      "wer": 0.708,
+      "cer": 0.126
+    },
+    "Marathi": {
+      "wer": 0.686,
+      "cer": 0.187
+    }
+  },
+  "Ananya": {
+    "English": {
+      "wer": 0.0,
+      "cer": 0.0
+    },
+    "Hindi": {
+      "wer": 0.292,
+      "cer": 0.086
+    },
+    "Kannada": {
+      "wer": 0.708,
+      "cer": 0.138
+    },
+    "Marathi": {
+      "wer": 0.745,
+      "cer": 0.216
+    }
+  },
+  "Arjun": {
+    "English": {
+      "wer": 0.088,
+      "cer": 0.027
+    },
+    "Hindi": {
+      "wer": 0.508,
+      "cer": 0.224
+    },
+    "Kannada": {
+      "wer": 0.75,
+      "cer": 0.201
+    },
+    "Marathi": {
+      "wer": 1.039,
+      "cer": 0.39
+    }
+  }
+}

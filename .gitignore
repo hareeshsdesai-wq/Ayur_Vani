@@ -1,0 +1,8 @@
+model/indic_parler_finetuned/
+Complete Audio Dataset - Copy/
+dataset/finetune_clips/
+dataset/whisper_segments.json
+DL AyurVani.md
+__pycache__/
+.gradio/
+*.pyc

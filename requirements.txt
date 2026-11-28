@@ -1,0 +1,11 @@
+torch
+transformers==4.46.1
+parler_tts
+gradio
+soundfile
+librosa
+scikit-learn
+pandas
+jiwer
+sentencepiece
+huggingface_hub
